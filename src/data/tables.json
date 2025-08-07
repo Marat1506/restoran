@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Стол 1", "seats": 4, "status": "available" },
+  { "id": 2, "name": "Стол 2", "seats": 2, "status": "available" },
+  { "id": 3, "name": "Стол 3", "seats": 6, "status": "available" },
+  { "id": 4, "name": "Стол 4", "seats": 4, "status": "available" }
+] 
